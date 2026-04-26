@@ -138,6 +138,7 @@ export default function LandingPage() {
             description="Tell us about your favorite hidden gem for deep work."
             buttons={[{ text: "Submit a Location", href: "#contact" }]}
             background={{ variant: "sparkles-gradient" }}
+            useInvertedBackground={false}
           />
         </div>
 
